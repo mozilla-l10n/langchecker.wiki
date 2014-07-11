@@ -4,6 +4,6 @@ To set it up, rename the file ```config/settings.inc.php.ini``` as ```config/set
 
 Then install dependencies (composer install).
 
-Available URLs
-CLI scripts syntax
-.lang files format
+* Available URLs
+* CLI scripts syntax
+* .lang files format
