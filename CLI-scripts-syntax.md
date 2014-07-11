@@ -1,11 +1,11 @@
 ## lang_update
 Update lang files: adding new strings from reference locales, removing tags, etc.
 
-### General syntax
+#### General syntax
 ```
 ./scripts/lang_update filename [websiteid] [localecode]
 ```
-### Examples
+#### Examples
 ```
 ./scripts/lang_update mozorg/home.lang 0 all
 ```
@@ -29,11 +29,11 @@ All files, all locales.
 ## import_locamotion
 Import data from Locamotion, using either local or remote.
 
-### General syntax
+#### General syntax
 ```
 ./scripts/import_locamotion [localecode] [filename] [importtype]
 ```
-### Examples
+#### Examples
 ```
 ./scripts/import_locamotion
 ```
@@ -61,13 +61,13 @@ Import one file for *it* from remote. Remote address is set in ```config/setting
 
 ## import_po
 Import a local .po file into a .lang file
-### General syntax
+#### General syntax
 ```
 ./scripts/import_oi po_filename lang_filename
 ```
 
 ## mark_active
-### General syntax
+#### General syntax
 ```
 ./scripts/mark_active filename
 ```
