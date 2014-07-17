@@ -63,7 +63,7 @@ Import one file for *it* from remote. Remote address is set in ```config/setting
 Import a local .po file into a .lang file
 #### General syntax
 ```
-./scripts/import_oi po_filename lang_filename
+./scripts/import_po po_filename lang_filename
 ```
 
 ## mark_active
