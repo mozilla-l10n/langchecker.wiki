@@ -1,37 +1,26 @@
-## lang_update
-Update lang files: adding new strings from reference locales, removing tags, etc.
+# Available CLI commands
+* [add_tags](#add_tags)
+* [import_locamotion](#import_locamotion)
+* [import_po](#import_po)
+* [import_transvision_id](#import_transvision_id)
+* [import_transvision_string](#import_transvision_string)
+* [lang_update](#lang_update)
+* [mark_active](#mark_active)
+
+## add_tags
+Add missing tag to a specific file (only mozilla.org)
 
 #### General syntax
 ```
-./scripts/lang_update filename [websiteid] [localecode]
+./scripts/add_tags [lang_filename]
 ```
-#### Examples
-```
-./scripts/lang_update mozorg/home.lang 0 all
-```
-One file, all locales. 2nd and 3rd parameters are optional for mozilla.org, element 0 in $sites.
-
-```
-./scripts/lang_update mozorg/home.lang 0 fr
-```
-One file, one locale (French in this case).
-
-```
-./scripts/lang_update all 0 fr
-```
-All files, one locale (French in this case).
-
-```
-./scripts/lang_update all 0 all
-```
-All files, all locales.
 
 ## import_locamotion
 Import data from Locamotion, using either local or remote.
 
 #### General syntax
 ```
-./scripts/import_locamotion [localecode] [filename] [importtype]
+./scripts/import_locamotion [locale_code] [lang_filename] [import_type]
 ```
 #### Examples
 ```
@@ -63,12 +52,68 @@ Import one file for *it* from remote. Remote address is set in ```config/setting
 Import a local .po file into a .lang file
 #### General syntax
 ```
-./scripts/import_po po_filename lang_filename
+./scripts/import_po [po_filename] [lang_filename]
 ```
+
+## import_transvision_id
+Use Transvision API to read a specific string ID, store translation in the .lang file if not already translated.
+
+#### General syntax
+```
+./scripts/import_transvision_id [lang_filename] [repo] [string_id]
+```
+
+#### Examples
+```
+./scripts/import_transvision_id main.lang aurora mobile/android/base/sync_strings.dtd:fxaccount_status_legal
+```
+Import translation for the requested string ID from Aurora into main.lang
+
+## import_transvision_string
+Use Transvision API to get a translation for a string, store translation in the .lang file if not already translated.
+
+#### General syntax
+```
+./scripts/import_transvision_string [lang_filename] [repo] [string]
+```
+
+#### Examples
+```
+./scripts/import_transvision_string main.lang aurora "Legal"
+```
+Import translation for "Legal" from Aurora into main.lang
+
+## lang_update
+Update lang files: adding new strings from reference locales, removing tags, etc.
+
+#### General syntax
+```
+./scripts/lang_update [lang_filename] [website_id] [locale_code]
+```
+#### Examples
+```
+./scripts/lang_update mozorg/home.lang 0 all
+```
+One file, all locales. 2nd and 3rd parameters are optional for mozilla.org, element 0 in $sites.
+
+```
+./scripts/lang_update mozorg/home.lang 0 fr
+```
+One file, one locale (French in this case).
+
+```
+./scripts/lang_update all 0 fr
+```
+All files, one locale (French in this case).
+
+```
+./scripts/lang_update all 0 all
+```
+All files, all locales.
 
 ## mark_active
 #### General syntax
 ```
-./scripts/mark_active filename
+./scripts/mark_active [lang_filename]
 ```
 Mark active a file, if completely translated, for all locales. Supports only mozilla.org
