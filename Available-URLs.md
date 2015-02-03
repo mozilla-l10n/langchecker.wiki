@@ -44,6 +44,11 @@ List of supported locale for a specific *PROJECTID* in JSON format. Available pr
 List of supported websites and pages. Add ```&website=XXX``` to display only pages for a specific website (e.g. ```&website=0``` to display only pages for mozilla.org
 
 ```
+/?action=optin&locale=LOCALEID
+```
+Display the list of optional pages available on mozilla.org, if they have been already requested for this locale or a link to file a bug on Bugzilla to request them.
+
+```
 /?action=translate&file=FILEID
 ```
 Display a page with all available translations of *FILEID*.
