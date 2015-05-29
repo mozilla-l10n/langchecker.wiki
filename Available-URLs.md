@@ -9,7 +9,7 @@ Display a list of supported locales.
 Display files complete and ready to be activated.
 
 ```
-/?action=api&file=FILEID```
+/?action=api&file=FILEID
 ```
 Display a list of strings available in *FILEID*. For each string is available a link to a JSON record of all available translations. Add ```&callback=FUNCTION``` to use a callback function.
 
@@ -47,6 +47,11 @@ List of supported websites and pages. Add ```&website=XXX``` to display only pag
 /?action=optin&locale=LOCALEID
 ```
 Display the list of optional pages available on mozilla.org, if they have been already requested for this locale or a link to file a bug on Bugzilla to request them.
+
+```
+/?action=snippets&locale=LOCALEID
+```
+Display all snippets in JSON format for this locale.
 
 ```
 /?action=translate&file=FILEID
