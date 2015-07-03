@@ -56,7 +56,7 @@ Display all snippets in JSON format for this locale.
 ```
 /?action=translate&file=FILEID
 ```
-Display a page with all available translations of *FILEID*.
+Display a page with all available translations of *FILEID*. Add ```&json``` to get data in JSON format.
 ***
 ```
 /?locale=LOCALEID
