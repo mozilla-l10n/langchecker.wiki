@@ -117,3 +117,8 @@ All files, all locales.
 ./scripts/mark_active [lang_filename]
 ```
 Mark active a file, if completely translated, for all locales. Supports only mozilla.org
+
+```
+./scripts/mark_not_active [lang_filename]
+```
+Remove the active tag from a file, for all locales. Supports only mozilla.org
