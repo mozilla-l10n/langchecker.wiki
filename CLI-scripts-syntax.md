@@ -1,5 +1,6 @@
 # Available CLI commands
 * [add_tags](#add_tags)
+* [export_surveys] (#export_surveys)
 * [import_locamotion](#import_locamotion)
 * [import_po](#import_po)
 * [import_transvision_id](#import_transvision_id)
@@ -14,6 +15,14 @@ Add missing tag to a specific file (only mozilla.org)
 #### General syntax
 ```
 ./scripts/add_tags [lang_filename]
+```
+
+## export_surveys
+Export completely localized survey files to Excel format (.xls). These files can be manually imported in SurveyGizmo (only surveys)
+
+#### General syntax
+```
+./scripts/export_surveys [lang_filename] [export_path]
 ```
 
 ## import_locamotion
