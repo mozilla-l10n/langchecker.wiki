@@ -6,6 +6,7 @@
 * [import_transvision_string](#import_transvision_string)
 * [lang_update](#lang_update)
 * [mark_active](#mark_active)
+* [mark_not_active](#mark_not_active)
 
 ## add_tags
 Add missing tag to a specific file (only mozilla.org)
@@ -118,6 +119,8 @@ All files, all locales.
 ```
 Mark active a file, if completely translated, for all locales. Supports only mozilla.org
 
+## mark_not_active
+#### General syntax
 ```
 ./scripts/mark_not_active [lang_filename]
 ```
