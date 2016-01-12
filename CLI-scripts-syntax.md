@@ -8,6 +8,7 @@
 * [lang_update](#lang_update)
 * [mark_active](#mark_active)
 * [mark_not_active](#mark_not_active)
+* [untracked_files](#untracked_files)
 
 ## add_tags
 Add missing tag to a specific file (only mozilla.org)
@@ -134,3 +135,16 @@ Mark active a file, if completely translated, for all locales. Supports only moz
 ./scripts/mark_not_active [lang_filename]
 ```
 Remove the active tag from a file, for all locales. Supports only mozilla.org
+
+## untracked_files
+#### General syntax
+```
+./scripts/untracked_files [websiteid] [locale] [absolute]
+```
+This script can be used to list, and potentially delete, untracked files from a repository. If called without parameters, it will display a list of all untracked files for mozilla.org, for all locales, with relative paths. 
+
+The output can be run from the root of the repository, and piped to actually delete the files. For example:
+```
+cd /path/to/www.mozilla.org
+/path/to/langchecker/app/scripts/untracked_files | xargs git rm $1
+```
