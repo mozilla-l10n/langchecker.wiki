@@ -41,7 +41,7 @@ List of supported locale for a specific *PROJECTID* in JSON format. Available pr
 ```
 /?action=listpages
 ```
-List of supported websites and pages. Add ```&website=XXX``` to display only pages for a specific website (e.g. ```&website=0``` to display only pages for mozilla.org
+List of supported websites and pages. Add ```&website=XXX``` to display only pages for a specific website (e.g. ```&website=0``` to display only pages for mozilla.org. Add ```&json``` to get data in JSON format.
 ***
 ```
 /?action=optin&locale=LOCALEID
