@@ -9,11 +9,6 @@ Display a list of supported locales.
 Display files complete and ready to be activated.
 ***
 ```
-/?action=api&file=FILEID
-```
-Display a list of strings available in *FILEID*. For each string is available a link to a JSON record of all available translations. Add ```&callback=FUNCTION``` to use a callback function.
-***
-```
 /?action=count
 ```
 Display number of untranslated strings for each locale. Add ```&json``` to get data in JSON format.
