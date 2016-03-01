@@ -24,6 +24,11 @@ Percentage of the l10n user base covered by requested locales. Example URL: ```?
 Display errors for all supported files.
 ***
 ```
+?action=listlocales&website=SITEID&json
+```
+List of supported locale for a specific *SITEID* in JSON format.
+***
+```
 ?action=listlocales&website=SITEID&file=FILEID&json
 ```
 List of supported locale for a specific *FILEID* in JSON format.
@@ -31,7 +36,7 @@ List of supported locale for a specific *FILEID* in JSON format.
 ```
 ?action=listlocales&project=PROJECTID&json
 ```
-List of supported locale for a specific *PROJECTID* in JSON format. Available projects: locamotion, marketplacebadge, slogans, snippets, snippets_main.
+List of supported locale for a specific *PROJECTID* in JSON format. Available projects: locamotion, marketplacebadge, slogans.
 ***
 ```
 /?action=listpages
