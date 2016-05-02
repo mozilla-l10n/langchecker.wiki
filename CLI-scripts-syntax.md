@@ -15,7 +15,7 @@ Add missing tag to a specific file (only mozilla.org)
 
 #### General syntax
 ```
-./scripts/add_tags [lang_filename]
+./app/scripts/add_tags [lang_filename]
 ```
 
 ## export_surveys
@@ -23,7 +23,7 @@ Export completely localized survey files to Excel format (.xls). These files can
 
 #### General syntax
 ```
-./scripts/export_surveys [lang_filename] [export_path]
+./app/scripts/export_surveys [lang_filename] [export_path]
 ```
 
 ## import_locamotion
@@ -31,31 +31,31 @@ Import data from Locamotion, using either local or remote.
 
 #### General syntax
 ```
-./scripts/import_locamotion [locale_code] [lang_filename] [import_type]
+./app/scripts/import_locamotion [locale_code] [lang_filename] [import_type]
 ```
 #### Examples
 ```
-./scripts/import_locamotion
+./app/scripts/import_locamotion
 ```
 Import all locales, all files, from a local clone specified in ```config/settings.inc.php```.
 
 ```
-./scripts/import_locamotion it
+./app/scripts/import_locamotion it
 ```
 Import all files for *it* from a local clone.
 
 ```
-./scripts/import_locamotion all mozorg/home.lang
+./app/scripts/import_locamotion all mozorg/home.lang
 ```
 Import one file for all locales from a local clone.
 
 ```
-./scripts/import_locamotion it mozorg/home.lang
+./app/scripts/import_locamotion it mozorg/home.lang
 ```
 Import one file for *it* from a local clone
 
 ```
-./scripts/import_locamotion it mozorg/home.lang remote
+./app/scripts/import_locamotion it mozorg/home.lang remote
 ```
 Import one file for *it* from remote. Remote address is set in ```config/settings.inc.php```.
 
@@ -63,7 +63,7 @@ Import one file for *it* from remote. Remote address is set in ```config/setting
 Import a local .po file into a .lang file
 #### General syntax
 ```
-./scripts/import_po [po_filename] [lang_filename]
+./app/scripts/import_po [po_filename] [lang_filename]
 ```
 
 ## import_transvision_id
@@ -71,12 +71,12 @@ Use Transvision API to read a specific string ID, store translation in the .lang
 
 #### General syntax
 ```
-./scripts/import_transvision_id [lang_filename] [repo] [string_id]
+./app/scripts/import_transvision_id [lang_filename] [repo] [string_id]
 ```
 
 #### Examples
 ```
-./scripts/import_transvision_id main.lang aurora mobile/android/base/sync_strings.dtd:fxaccount_status_legal
+./app/scripts/import_transvision_id main.lang aurora mobile/android/base/sync_strings.dtd:fxaccount_status_legal
 ```
 Import translation for the requested string ID from Aurora into main.lang
 
@@ -85,12 +85,12 @@ Use Transvision API to get a translation for a string, store translation in the 
 
 #### General syntax
 ```
-./scripts/import_transvision_string [lang_filename] [repo] [string]
+./app/scripts/import_transvision_string [lang_filename] [repo] [string]
 ```
 
 #### Examples
 ```
-./scripts/import_transvision_string main.lang aurora "Legal"
+./app/scripts/import_transvision_string main.lang aurora "Legal"
 ```
 Import translation for "Legal" from Aurora into main.lang
 
@@ -99,47 +99,47 @@ Update lang files: adding new strings from reference locales, removing tags, etc
 
 #### General syntax
 ```
-./scripts/lang_update [lang_filename] [website_id] [locale_code]
+./app/scripts/lang_update [lang_filename] [website_id] [locale_code]
 ```
 #### Examples
 ```
-./scripts/lang_update mozorg/home.lang 0 all
+./app/scripts/lang_update mozorg/home.lang 0 all
 ```
 One file, all locales. 2nd and 3rd parameters are optional for mozilla.org, element 0 in $sites.
 
 ```
-./scripts/lang_update mozorg/home.lang 0 fr
+./app/scripts/lang_update mozorg/home.lang 0 fr
 ```
 One file, one locale (French in this case).
 
 ```
-./scripts/lang_update all 0 fr
+./app/scripts/lang_update all 0 fr
 ```
 All files, one locale (French in this case).
 
 ```
-./scripts/lang_update all 0 all
+./app/scripts/lang_update all 0 all
 ```
 All files, all locales.
 
 ## mark_active
 #### General syntax
 ```
-./scripts/mark_active [lang_filename]
+./app/scripts/mark_active [lang_filename]
 ```
 Mark active a file, if completely translated, for all locales. Supports only mozilla.org
 
 ## mark_not_active
 #### General syntax
 ```
-./scripts/mark_not_active [lang_filename]
+./app/scripts/mark_not_active [lang_filename]
 ```
 Remove the active tag from a file, for all locales. Supports only mozilla.org
 
 ## untracked_files
 #### General syntax
 ```
-./scripts/untracked_files [websiteid] [locale] [absolute]
+./app/scripts/untracked_files [websiteid] [locale] [absolute]
 ```
 This script can be used to list, and potentially delete, untracked files from a repository. If called without parameters, it will display a list of all untracked files for mozilla.org, for all locales, with relative paths. 
 
