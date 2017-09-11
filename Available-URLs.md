@@ -36,7 +36,7 @@ List of supported locale for a specific *FILEID* in JSON format.
 ```
 ?action=listlocales&project=PROJECTID&json
 ```
-List of supported locale for a specific *PROJECTID* in JSON format. Available projects: langchecker (all supported locales), locamotion, marketplacebadge, slogans.
+List of supported locale for a specific *PROJECTID* in JSON format. Available projects: langchecker (all supported locales), marketplacebadge, slogans.
 ***
 ```
 /?action=listpages
