@@ -1,7 +1,6 @@
 # Available CLI commands
 * [add_tags](#add_tags)
-* [export_surveys] (#export_surveys)
-* [import_locamotion](#import_locamotion)
+* [export_surveys](#export_surveys)
 * [import_po](#import_po)
 * [import_transvision_id](#import_transvision_id)
 * [import_transvision_string](#import_transvision_string)
@@ -25,39 +24,6 @@ Export completely localized survey files to Excel format (.xls). These files can
 ```
 ./app/scripts/export_surveys [lang_filename] [export_path]
 ```
-
-## import_locamotion
-Import data from Locamotion, using either local or remote.
-
-#### General syntax
-```
-./app/scripts/import_locamotion [locale_code] [lang_filename] [import_type]
-```
-#### Examples
-```
-./app/scripts/import_locamotion
-```
-Import all locales, all files, from a local clone specified in ```config/settings.inc.php```.
-
-```
-./app/scripts/import_locamotion it
-```
-Import all files for *it* from a local clone.
-
-```
-./app/scripts/import_locamotion all mozorg/home.lang
-```
-Import one file for all locales from a local clone.
-
-```
-./app/scripts/import_locamotion it mozorg/home.lang
-```
-Import one file for *it* from a local clone
-
-```
-./app/scripts/import_locamotion it mozorg/home.lang remote
-```
-Import one file for *it* from remote. Remote address is set in ```config/settings.inc.php```.
 
 ## import_po
 Import a local .po file into a .lang file
