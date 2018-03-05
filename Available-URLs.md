@@ -56,7 +56,12 @@ Display all snippets in JSON format for this locale.
 ```
 /?action=translate&file=FILEID
 ```
-Display a page with all available translations of *FILEID*. Add ```&json``` to get data in JSON format.
+Display a page with all available translations of *FILEID*, grouped by strings. Add ```&json``` to get data in JSON format.
+***
+```
+/?action=review&file=FILEID
+```
+Display a page with all available translations of *FILEID* in a Mozilla email template.
 ***
 ```
 /?locale=LOCALEID
